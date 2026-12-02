@@ -10,3 +10,7 @@ data/*.tmp
 /.env.*
 !/.env.example
 !/.env.*.example
+
+# Local app data and agent settings
+data/
+.claude/
